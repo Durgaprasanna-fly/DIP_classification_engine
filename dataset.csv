@@ -1,0 +1,17 @@
+text,label
+"My credit card is 1234567812345678",financial
+"My password is admin123",credentials
+"Hello this is public info",non-sensitive
+"Email me at user@gmail.com",pii
+"Bank account number is 9876543210",financial
+"Confidential company report",sensitive
+"Shareholder payout file contains routing number 110000000",financial
+"Temporary password for VPN is Winter#2026",credentials
+"Customer phone 555-123-4567 and email jane@client.com",pii
+"Internal board deck for merger review",sensitive
+"Weekly cafeteria menu is public",non-sensitive
+"Payroll export with salary bands and bonuses",financial
+"Admin login credential reset token is 998877",credentials
+"Employee home address and emergency phone contact",pii
+"Draft product roadmap for next quarter",sensitive
+"Published press release and launch copy",non-sensitive
